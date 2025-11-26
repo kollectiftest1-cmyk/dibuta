@@ -1,0 +1,566 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GhostTextManager">
+    <option name="inputs">
+      <map>
+        <entry key="Android Bundled 1693ms node_modules\expo\AppEntry.js (1 module)&#10; LOG   Ouverture de la base de données unique...&#10; LOG   Vérification des migrations...&#10; LOG   Version DB: 0 → Cible: 1&#10; LOG   Migration V1: Création complète du schéma&#10; ERROR  ❌ Erreur lors des migrations: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: conversationId]&#10; ERROR  ❌ Erreur initialisation DB: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: conversationId]&#10; ERROR  ❌ Erreur lors de l'initialisation: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: conversationId]">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763823281426" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="ERROR  Erreur chargement photos récentes: [Error: Call to function 'ExpoMediaLibrary.requestPermissionsAsync' has been rejected.&#10;→ Caused by: You have requested the AUDIO permission, but it is not declared in AndroidManifest. Update expo-media-library config plugin to include the permission before requesting it.]&#10; WARN  The &lt;CameraView&gt; component does not support children. This may lead to inconsistent behaviour or crashes. If you want to render content on top of the Camera, consider using absolute positioning.&#10; ERROR  Erreur chargement photos récentes: [Error: Call to function 'ExpoMediaLibrary.requestPermissionsAsync' has been rejected.&#10;→ Caused by: You have requested the AUDIO permission, but it is not declared in AndroidManifest. Update expo-media-library config plugin to include the permission before requesting it.]&#10; ERROR  Erreur chargement photos récentes: [Error: Call to function 'ExpoMediaLibrary.requestPermissionsAsync' has been rejected.&#10;→ Caused by: You have requested the AUDIO permission, but it is not declared in AndroidManifest. Update expo-media-library config plugin to include the permission before requesting it.]&#10; ERROR  Erreur chargement album: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: createdAt]&#10; ERROR  Erreur chargement photos récentes: [Error: Call to function 'ExpoMediaLibrary.requestPermissionsAsync' has been rejected.&#10;→ Caused by: You have requested the AUDIO permission, but it is not declared in AndroidManifest. Update expo-media-library config plugin to include the permission before requesting it.]&#10; ERROR  Erreur sélection photo: [TypeError: Cannot read property 'Images' of undefined]&#10; ERROR  Erreur chargement photos récentes: [Error: Call to function 'ExpoMediaLibrary.requestPermissionsAsync' has been rejected.&#10;→ Caused by: You have requested the AUDIO permission, but it is not declared in AndroidManifest. Update expo-media-library config plugin to include the permission before requesting it.]&#10;&#10; ERROR  The action 'NAVIGATE' with payload {&quot;name&quot;:&quot;FolderDetail&quot;,&quot;params&quot;:{&quot;folderId&quot;:&quot;9428fe56-6bdc-46a5-b236-77e8c8805cbd&quot;,&quot;userId&quot;:&quot;115e1f7e-8029-48b2-91ea-5014819ede53&quot;}} was not handled by any navigator.&#10;&#10;Do you have a screen named 'FolderDetail'?&#10;&#10;If you're trying to navigate to a screen in a nested navigator, see https://reactnavigation.org/docs/nesting-navigators#navigating-to-a-screen-in-a-nested-navigator.&#10;&#10;This is a development-only warning and won't be shown in production.&#10;&#10;This is a development-only warning and won't be shown in production.&#10; ERROR  Erreur création événement: [Error: Call to function 'NativeStatement.finalizeAsync' has been rejected.&#10;→ Caused by: Error code : CHECK constraint failed: eventType IN (&#10;        'reunion', 'wedding', 'birthday', 'anniversary',&#10;        'funeral', 'baptism', 'graduation', 'other'&#10;      )]&#10; ERROR  Erreur création événement: [Error: Call to function 'NativeStatement.finalizeAsync' has been rejected.&#10;→ Caused by: Error code : CHECK constraint failed: eventType IN (&#10;        'reunion', 'wedding', 'birthday', 'anniversary',&#10;        'funeral', 'baptism', 'graduation', 'other'&#10;      )]&#10; ERROR  Erreur chargement événement: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: ep.photoId]&#10;&#10;&#10;&#10;je ne vois pas aussi les albums cree apres avoir capturer une photo.&#10;aussi les filtre ne marche pas.&#10;&#10;annalyse tout ces probleme et arrange ca comme un expert fullstack">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763827013231" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="ERROR  Erreur chargement stats V2: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: m.isDeleted]">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763822566993" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="ERROR  Erreur chargement stats V2: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: m.isDeleted]&#10;&#10;&#10; ERROR  Erreur chargement conversations: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: m.sentAt]&#10; ERROR  Erreur chargement familles: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: m.sentAt]">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763822660862" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="ERROR  Erreur chargement stats V2: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such table: conversation_participants]">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763822443354" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="ERROR  Erreur import contacts: [Error: crypto.getRandomValues() not supported. See https://github.com/uuidjs/uuid#getrandomvalues-not-supported]&#10; ERROR  The action 'REPLACE' with payload {&quot;name&quot;:&quot;DownloadData&quot;} was not handled by any navigator.&#10;&#10;Do you have a screen named 'DownloadData'?&#10;&#10;If you're trying to navigate to a screen in a nested navigator, see https://reactnavigation.org/docs/nesting-navigators#navigating-to-a-screen-in-a-nested-navigator.&#10;&#10;This is a development-only warning and won't be shown in production.&#10;&#10;&#10;&#10;aussi il y a pas un endroit pour completer mes infomations">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1762977213206" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="ERROR  Erreur initialisation DB v2: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: creatorId]&#10; ERROR  ❌ Erreur lors de l'initialisation: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: creatorId]&#10; ERROR  Erreur chargement événements: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: e.creatorId]&#10; ERROR  Erreur création événement: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : table family_events has no column named creatorId]&#10;&#10;&#10;garde toujous l'idée de syncronisation en ligne">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763567301153" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="ERROR  Erreur initialisation DB v2: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: creatorId]&#10; LOG   Tentative de recréation complète de la base de données...&#10; LOG  ️ Ancienne base de données supprimée&#10; ERROR  ❌ Impossible de recréer la base de données: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: creatorId]&#10; ERROR  ❌ Erreur lors de l'initialisation: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: creatorId]&#10;&#10;&#10;&#10;aaaaaah regarde la documentation de comment expo sqlite foctionne.&#10;bref ca dois etre caustaud parceque ca va etre syncriniser dans le backend serveur en ligne( futur )  mais pour l'instant nous aimerions d'abord que tout soit cool en local(hors ligne) puis on va creer routes pour syncronisation.">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763815514794" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="ERROR  Erreur initialisation DB v2: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: creatorId]&#10; LOG   Tentative de recréation complète de la base de données...&#10; LOG  ️ Ancienne base de données supprimée&#10; ERROR  ❌ Impossible de recréer la base de données: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: creatorId]&#10; ERROR  ❌ Erreur lors de l'initialisation: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: creatorId]&#10;&#10;&#10;&#10;aaaaaah regarde la documentation de comment expo sqlite foctionne.&#10;bref ca dois etre caustaud parceque ca va etre syncriniser dans le backend serveur en ligne( futur )  mais pour l'instant nous aimerions d'abord que tout soit cool en local(hors ligne) puis on va creer routes pour syncronisation.&#10;&#10;fait ca comme un expert an devellopement mobile et expert en backend">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763815540101" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="ERROR  Erreur inscription: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : table users has no column named passwordHash]&#10;&#10;je ne dois pas entre la famille d'orrigien a l'inxcription.&#10;mais je doit jute creer mon compte et remplir mon profil(les information complet.&#10;&#10;c'est atraver les creation sdes liens que ca serais le moment d'etre affecter dans une famille">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="2.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1762975674131" />
+                  <option value="1762975043628" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="ERROR  Erreur inscription: [Error: Call to function 'NativeStatement.finalizeAsync' has been rejected.&#10;→ Caused by: Error code : NOT NULL constraint failed: users.password_hash]">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1762976255416" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="ERROR  The action 'NAVIGATE' with payload {&quot;name&quot;:&quot;ParentalityTest&quot;,&quot;params&quot;:{&quot;userId&quot;:&quot;user_1762976380593_mcdipiby4&quot;}} was not handled by any navigator.&#10;&#10;Do you have a screen named 'ParentalityTest'?&#10;&#10;If you're trying to navigate to a screen in a nested navigator, see https://reactnavigation.org/docs/nesting-navigators#navigating-to-a-screen-in-a-nested-navigator.&#10;&#10;This is a development-only warning and won't be shown in production.&#10; ERROR  The action 'NAVIGATE' with payload {&quot;name&quot;:&quot;Albums&quot;,&quot;params&quot;:{&quot;userId&quot;:&quot;user_1762976380593_mcdipiby4&quot;}} was not handled by any navigator.&#10;&#10;Do you have a screen named 'Albums'?&#10;&#10;If you're trying to navigate to a screen in a nested navigator, see https://reactnavigation.org/docs/nesting-navigators#navigating-to-a-screen-in-a-nested-navigator.&#10;&#10;This is a development-only warning and won't be shown in production.&#10; ERROR  The action 'NAVIGATE' with payload {&quot;name&quot;:&quot;ParentalityTest&quot;,&quot;params&quot;:{&quot;userId&quot;:&quot;user_1762976380593_mcdipiby4&quot;}} was not handled by any navigator.&#10;&#10;Do you have a screen named 'ParentalityTest'?&#10;&#10;If you're trying to navigate to a screen in a nested navigator, see https://reactnavigation.org/docs/nesting-navigators#navigating-to-a-screen-in-a-nested-navigator.&#10;&#10;This is a development-only warning and won't be shown in production.">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="2.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1762979661740" />
+                  <option value="1762979652794" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="ERROR  The action 'NAVIGATE' with payload {&quot;name&quot;:&quot;Register&quot;} was not handled by any navigator.&#10;&#10;Do you have a screen named 'Register'?&#10;&#10;If you're trying to navigate to a screen in a nested navigator, see https://reactnavigation.org/docs/nesting-navigators#navigating-to-a-screen-in-a-nested-navigator.&#10;&#10;This is a development-only warning and won't be shown in production.">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763819881082" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="ERROR  [Error: A navigator cannot contain multiple 'Screen' components with the same name (found duplicate screen named 'Documents')]">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1762980310865" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="LOG   Tentative de recréation complète de la base de données...&#10; ERROR  ❌ Erreur lors de l'initialisation: [Error: Call to function 'ExpoSQLite.deleteDatabaseAsync' has been rejected.&#10;→ Caused by: Unable to delete database '/data/data/host.exp.exponent/files/SQLite/dibuta_v2.db' that is currently open. Close it prior to deletion.]&#10; ERROR  [ReferenceError: Property 'checkActiveEvents' doesn't exist]&#10;&#10;&#10;si possible supprime toutes la base de données recommence">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763815102870" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="a pres inscription :&#10; LOG  ✅ Utilisateur créé: {&quot;firstName&quot;: &quot;Jordache &quot;, &quot;id&quot;: &quot;e4a4f9d6-3be2-45ed-88c3-b6e03d37a19b&quot;, &quot;phone&quot;: &quot;+243892669552&quot;}&#10; LOG  ✅ Inscription réussie, utilisateur créé: e4a4f9d6-3be2-45ed-88c3-b6e03d37a19b&#10; ERROR  Erreur connexion: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: lastSeen]&#10; ERROR  Erreur inscription: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: lastSeen">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763821117071" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="ajoute aussi une possibilité de creer une evenement familiale.&#10;si je creer l'evenement : nom, date, heur debu et heur fin.&#10;et si je valide ca creer un lien que je peut envoyer si quelqu'un l'obtien et clique , ca reserve dans, et que si il capture une photo depuis l'application pendant ca moment la de l'event ca ira dans l'alboum avec le nom de l'event creer.&#10;et aussi uen personne peut creer une geniologie si sa famille n'est aps encore ajouter(les premier user de l'application).&#10;bref voici l'idée de plus dans la pate forme.">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763566142514" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="ajoute aussi une possibilité de creer une evenement familiale.&#10;si je creer l'evenement : nom, date, heur debu et heur fin.&#10;et si je valide ca creer un lien que je peut envoyer si quelqu'un l'obtien et clique , ca reserve dans, et que si il capture une photo depuis l'application pendant ca moment la de l'event ca ira dans l'alboum avec le nom de l'event creer.&#10;et aussi uen personne peut creer une geniologie si sa famille n'est aps encore ajouter(les premier user de l'application).&#10;bref voici l'idée de plus dans la pate forme.&#10;&#10;fait ca comme un expert">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763566154469" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="aussi il ya @&lt;file_name&gt;  ca sert a quoi ?&#10;aussi c'est pas seulement quans seulement il y a events mais comme peut etres maintenant j(ai pas de events je peut capturer et l'ors de l'enregistrement ca me demande. choisissez l'album ou tu veux l'enregistrer. ou enregistrer dan sle telephon seulement.&#10;&#10;aussi si on creer un evenement d'office ca creer une album( ou serais stocker les photos de l'events">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763824566885" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="c'est bon :&#10;Android Bundled 74041ms node_modules\expo\AppEntry.js (1840 modules)&#10; LOG   Ouverture de la base de données unique...&#10; LOG   Vérification des migrations...&#10; LOG   Version DB: 0 → Cible: 2&#10; LOG   Migration V1: Tables de base unifiées&#10; LOG  ✅ Migration V1 terminée&#10; LOG   Migration V2: Événements, Généalogie, Albums, Documents&#10; LOG  ✅ Migration V2 terminée&#10; LOG  ✅ Migrations terminées (v2)&#10; LOG  ✅ Base de données prête!&#10; LOG  ✅ Base de données initialisée avec succès&#10; ERROR  Erreur inscription: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : table users has no column named dateOfBirth]&#10;&#10;&#10;mais lors de l'inscription j'ai ca comme erreur :&#10; ERROR  Erreur inscription: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : table users has no column named dateOfBirth]&#10;&#10;&#10;alorsque je vais completer mon profils une fois connecter :&#10;&#10;a l'inscription seulement le nom, poste nom et prenom , numero (va utiliser pour se connecter, et mot de passe et le reste une fois connecter">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763817478039" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="continu">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763836435430" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="dans   apres avoir capturer une photo, je ne vois pas les album pour choisir&#10;dans voir album j'ai cet erreur :&#10; ERROR  Erreur chargement album: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code ]&#10;&#10;et dans voir evenement :&#10; ERROR  Erreur chargement événement: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: ep.photoId]&#10;&#10;ici dans voir dossier :&#10;&#10; ERROR  Erreur chargement dossier: [TypeError: 0, _databaseDocumentsOperations.getSubFolders is not a function (it is undefined)]">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763830503419" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="dans creation genealogir j'ai cette erreur :&#10; ERROR  Erreur création généalogie: [Error: Call to function 'NativeStatement.finalizeAsync' has been rejected.&#10;→ Caused by: Error code : NOT NULL constraint failed: genealogy_trees.userId]&#10;&#10;&#10;aussi dans le activeEvent dans le @&lt;file_name&gt;  devrais conduire directement dans le @&lt;file_name&gt; mais en selectionnant deja l'album de l'evenement(ce qui va faire en sorte de capturer directement sans demande la ou on va le garder, et on peut aussi voir la photo capturer).&#10;&#10;fait ca comme les expert devellopeur de snapchat">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763833447586" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="dans ecran suggersionle alert ne finis pas ca viens bcp.&#10;&#10;aussi regarde ca :&#10;&#10; ERROR  Erreur lors de la récupération des membres: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: java.lang.NullPointerException: java.lang.NullPointerException]&#10; ERROR  The action 'REPLACE' with payload {&quot;name&quot;:&quot;ImportContacts&quot;} was not handled by any navigator.&#10;&#10;Do you have a screen named 'ImportContacts'?&#10;&#10;If you're trying to navigate to a screen in a nested navigator, see https://reactnavigation.org/docs/nesting-navigators#navigating-to-a-screen-in-a-nested-navigator.&#10;&#10;This is a development-only warning and won't be shown in production.&#10; ERROR  The action 'NAVIGATE' with payload {&quot;name&quot;:&quot;ImportContacts&quot;} was not handled by any navigator.&#10;&#10;Do you have a screen named 'ImportContacts'?&#10;&#10;If you're trying to navigate to a screen in a nested navigator, see https://reactnavigation.org/docs/nesting-navigators#navigating-to-a-screen-in-a-nested-navigator.&#10;&#10;This is a development-only warning and won't be shown in production.&#10;Android Bundled 189ms node_modules\expo\AppEntry.js (1 module)">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1762976666536" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="j'ai constaté ca :&#10; ERROR  Erreur chargement stats V2: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: java.lang.NullPointerException: java.lang.NullPointerException]&#10;&#10;&#10;et aussi ajoute la possibilite de creer des album photo et  creer des dossiers des document.&#10;&#10;et en fin pour le profil nous avons :&#10;province&gt;ville/territoire&gt;commune/secteur&gt;quartier/village">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1762978459787" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="j'ai dis fint ces errerus :&#10;Android Bundled 1578ms node_modules\expo\AppEntry.js (1 module)&#10; LOG   Ouverture de la base de données unique...&#10; LOG   Vérification des migrations...&#10; LOG   Version DB: 0 → Cible: 2&#10; LOG   Migration V1: Tables de base unifiées&#10; LOG  ✅ Migration V1 terminée&#10; LOG   Migration V2: Événements, Généalogie, Albums, Documents&#10; ERROR  ❌ Erreur lors des migrations: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: eventDate]&#10; ERROR  ❌ Erreur initialisation DB: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: eventDate]&#10; ERROR  ❌ Erreur lors de l'initialisation: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: eventDate]&#10; ERROR  Erreur initialisation session: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: isActive]&#10;&#10;&#10;stp fait ca bien&#10;&#10;mais je vois encore le truc des version">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763816554100" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="j'ai toujour cet erreur :&#10; ERROR  Erreur initialisation DB v2: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: creatorId]&#10; ERROR  ❌ Erreur lors de l'initialisation: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: creatorId]&#10;&#10;&#10;et aussi le camera dois etre dans l'acceuil si c'est l'heure d'une evenement dot il a ouvert le lien ca envoi direct si c'est pas l'heure ca enregisre dans son telephone.&#10;si c'est l'heur de l'evenement ca doit apparaitre en haut un signalement que vous ete das une evement&#10;&#10;&#10; ERROR  The action 'NAVIGATE' with payload {&quot;name&quot;:&quot;AlbumDetail&quot;,&quot;params&quot;:{&quot;albumId&quot;:&quot;eeef39ea-0349-4e67-bd8c-81116f1bcc6c&quot;,&quot;userId&quot;:&quot;user_1763566094740_1fvoz81p9&quot;}} was not handled by any navigator.&#10;&#10;Do you have a screen named 'AlbumDetail'?&#10;&#10;If you're trying to navigate to a screen in a nested navigator, see https://reactnavigation.org/docs/nesting-navigators#navigating-to-a-screen-in-a-nested-navigator.&#10;&#10;This is a development-only warning and won't be shown in production.">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763814638963" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="j'ai toujour cet erreur :&#10; ERROR  Erreur initialisation DB v2: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: creatorId]&#10; ERROR  ❌ Erreur lors de l'initialisation: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: creatorId]&#10;&#10;&#10;et aussi le camera dois etre dans l'acceuil si c'est leur d'une evenement ca envoi direct si c'est pas l'heure ca enregisre dans son telephone.&#10;si c'est l'heur de l'evenement ca doit apparaitre en haut un signalement que vous ete das une evement&#10;&#10;&#10; ERROR  The action 'NAVIGATE' with payload {&quot;name&quot;:&quot;AlbumDetail&quot;,&quot;params&quot;:{&quot;albumId&quot;:&quot;eeef39ea-0349-4e67-bd8c-81116f1bcc6c&quot;,&quot;userId&quot;:&quot;user_1763566094740_1fvoz81p9&quot;}} was not handled by any navigator.&#10;&#10;Do you have a screen named 'AlbumDetail'?&#10;&#10;If you're trying to navigate to a screen in a nested navigator, see https://reactnavigation.org/docs/nesting-navigators#navigating-to-a-screen-in-a-nested-navigator.&#10;&#10;This is a development-only warning and won't be shown in production.">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763814602987" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="je ne vois pas dans home le button pour aller dans l'endroit camera pour capturer des photos">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763823819218" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="je ne vois pas dans home le button pour aller dans l'endroit camera pour capturer des photos&#10;&#10;et ca dans voir l'evenement :&#10; ERROR  Erreur chargement événement: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: ep.addedAt]">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763823907373" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="je ne vois pas la possible le boutton ajoute album et ajouter document, et aussi la partie teste de parenter. enleve la partie fonctionnalité V2.0.&#10;&#10;et ajoute un avatar dans le coin droite de home">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1762979292050" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="je vois un sceen qui est dans le bottomTabs (arbre)&#10;&#10;Arbre genealogie ca sert a quoi et commnt acceder a GenealogyTreeScreen.js&#10;&#10;&#10;aussi implementer deja commme un expert toujours :&#10;AddGenealogyMember.js - Écran pour ajouter un membre&#10;EditGenealogyMember.js - Écran pour modifier un membre&#10;EditGenealogyTree.js - Écran pour modifier l'arbre&#10;Vue graphique - Arbre visuel interactif (D3.js ou react-native-svg)">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763835375426" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="lors de l'inscription :&#10; ERROR  Erreur inscription: [Error: crypto.getRandomValues() not supported. See https://github.com/uuidjs/uuid#getrandomvalues-not-supported]">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763820216138" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="lors de l'inscription :&#10; ERROR  Erreur inscription: [Error: crypto.getRandomValues() not supported. See https://github.com/uuidjs/uuid#getrandomvalues-not-supported]&#10;&#10;&#10;et aussi on se connecte directement apres l'inscription.&#10;on peut completer le profil meme plus tard mais deja utiiser l'app et dej authentifier.">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763820274310" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="pour quoi n'est pas faire une seul et unique migration ?&#10;et tous se face une seul fois">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="2.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763818825043" />
+                  <option value="1763817979730" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="pourquui si je prend la photo ca recharge l'application ?&#10;regarde cette depreciation :&#10; WARN  [expo-image-picker] `ImagePicker.MediaTypeOptions` have been deprecated. Use `ImagePicker.MediaType` or an array of `ImagePicker.MediaType` instead.&#10; ERROR  Erreur chargement album: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: createdAt]&#10;&#10;aussi j'ai ca dans le detail de album&#10;&#10;aussi le camera doit etre comme celle de snapshat(pas besoin de demander camera ou phone)&#10;direct camera avec en ba une possibilité de aller voir dans galerie.&#10;&#10;et aussi possibilité de metre des jolie filtre mais en gardans l'application optmal">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763825671268" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="regarde ca :&#10;Android Bundled 585ms node_modules\expo\AppEntry.js (1 module)&#10; LOG  ✅ Toutes les tables ont été créées avec succès&#10; LOG  ✅ Base de données V1 initialisée avec succès&#10; LOG   Ouverture de la base de données...&#10; LOG   Vérification des migrations...&#10; LOG   Version DB: 0 → Cible: 2&#10; LOG   Migration V1: Tables de base&#10; ERROR  ❌ Erreur lors des migrations: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: receiverId]&#10; ERROR  ❌ Erreur initialisation DB v2: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: receiverId]&#10; ERROR  ❌ Erreur lors de l'initialisation: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: receiverId]&#10;&#10;&#10;pourquoi il ya des bd version 2 utilise un seul BD pour l'application pas de version 1 ou 2&#10;&#10;une seul et unique bdd.&#10;annalyse profondemen tout comme un expert professionnal et resous moi definitivement ces probleme">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763816185122" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="regarde ca :&#10;si gentre dans detail de l'album j'ai toujours ca :&#10; ERROR  Erreur chargement album: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: createdAt]&#10;&#10;detail doccier :&#10; ERROR  Erreur chargement dossier: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: createdAt]&#10;&#10;dans evenement :&#10; ERROR  Erreur chargement événement: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: p.createdAt]&#10;&#10;si je creer votre geneologie :&#10;&#10; ERROR  Erreur création généalogie: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : table genealogy_trees has no column named originPlace]&#10;&#10;&#10;arrange ca bien s'il te plait.&#10;&#10;une bonne fois pour toute">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763832270829" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="regarde ca :&#10;si gentre dans detail de l'album j'ai toujours ca :&#10; ERROR  Erreur chargement album: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: createdAt]&#10;&#10;detail doccier :&#10; ERROR  Erreur chargement dossier: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: createdAt]&#10;&#10;dans evenement :&#10; ERROR  Erreur chargement événement: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: p.createdAt]&#10;&#10;si je creer votre geneologie :&#10;&#10; ERROR  Erreur création généalogie: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : table genealogy_trees has no column named originPlace]&#10;&#10;&#10;arrange ca bien s'il te plait.&#10;&#10;une bonne fois pour toute.&#10;&#10;annalyse bien le probleme avant de donner une solution">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763832519430" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="regarde ces erreur :&#10; ERROR  The action 'REPLACE' with payload {&quot;name&quot;:&quot;GenealogyTree&quot;,&quot;params&quot;:{&quot;treeId&quot;:&quot;1f61ce7a-b344-4170-8cf9-2cecae0d89a9&quot;,&quot;userId&quot;:&quot;876136f1-50d5-4966-909f-e584c9b5638c&quot;}} was not handled by any navigator.&#10;&#10;Do you have a screen named 'GenealogyTree'?&#10;&#10;If you're trying to navigate to a screen in a nested navigator, see https://reactnavigation.org/docs/nesting-navigators#navigating-to-a-screen-in-a-nested-navigator.&#10;&#10;&#10;aussi apres avoir creer l'arbre on dois deja voir l'arbre avec la possibilité ( fait ca comme expert en genealogie et devellopement mobile avec react natuive expo )">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763834559453" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="regarde cett erreur dans arbre :&#10; ERROR  Erreur chargement généalogies: [TypeError: Cannot read property 'id' of undefined]">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763836935036" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="regarde moi ces probleme :&#10; ERROR  Erreur initialisation DB v2: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: creatorId]&#10; ERROR  ❌ Erreur lors de l'initialisation: [Error: Call to function 'NativeDatabase.execAsync' has been rejected.&#10;→ Caused by: no such column: creatorId]&#10;&#10;&#10;et aussi regarde dans notre idée sur les album photos comme on a dis un endroit on peut creer d'evenement et envoyer le lien et si on clique dessus ca ouvre direct l'appli et enregistre l'evenement et une fois que il veux capurer les photos des evenements dans l'application comment il ferais ?&#10;il faut alors ajouter une partier des camera pour capturer les photos qui sera enregistrer dasn l'album de l'evenement en cour.&#10;&#10;&#10;fait ca comme un expert">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763813759735" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="regarde mon applis regarde cet erreur :&#10;PS C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile&gt; npx expo start&#10;Starting project at C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile&#10;› Port 8081 is being used by another process&#10;√ Use port 8082 instead? ... yes&#10;Starting Metro Bundler&#10;Error while reading cache, falling back to a full crawl:&#10; Error: Unable to deserialize cloned data due to invalid or unsupported version.&#10;    at deserialize (node:v8:435:7)&#10;    at DiskCacheManager.read (C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile\node_modules\@&lt;file_name&gt;&#10;    at FileMap.read (C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile\node_modules\@&lt;file_name&gt;&#10;    at C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile\node_modules\@&lt;file_name&gt;&#10;    at DependencyGraph.ready (C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile\node_modules\@&lt;file_name&gt;&#10;    at Bundler.ready (C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile\node_modules\@&lt;file_name&gt;&#10;    at IncrementalBundler.ready (C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile\node_modules\@&lt;file_name&gt;&#10;    at Server.ready (C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile\node_modules\@&lt;file_name&gt;&#10;TypeError: fetch failed&#10;    at node:internal/deps/undici/undici:13510:13&#10;    at processTicksAndRejections (node:internal/process/task_queues:105:5)&#10;    at fetchWithCredentials (C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile\node_modules\expo\node_modules\@&lt;file_name&gt;&#10;    at cachedFetch (C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile\node_modules\expo\node_modules\@&lt;file_name&gt;&#10;    at getVersionsAsync (C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile\node_modules\expo\node_modules\@&lt;file_name&gt;&#10;    at getRemoteVersionsForSdkAsync (C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile\node_modules\expo\node_modules\@&lt;file_name&gt;&#10;    at getCombinedKnownVersionsAsync (C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile\node_modules\expo\node_modules\@&lt;file_name&gt;&#10;    at getVersionedDependenciesAsync (C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile\node_modules\expo\node_modules\@&lt;file_name&gt;&#10;    at validateDependenciesVersionsAsync (C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile\node_modules\expo\node_modules\@&lt;file_name&gt;&#10;    at startAsync (C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile\node_modules\expo\node_modules\@&lt;file_name&gt;&#10;PS C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile&gt;&#10;PS C:\Users\NZ\Desktop\Kollectif\Dibuta\mobile&gt;">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="3.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763565528877" />
+                  <option value="1763565227074" />
+                  <option value="1763565218345" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="toue les action :&#10; ERROR  Erreur chargement stats V2: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such table: conversation_participants]&#10; ERROR  Erreur chargement albums: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: a.userId]&#10; ERROR  Erreur chargement conversations: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such table: conversations]&#10; ERROR  Erreur chargement conversations: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such table: conversations]&#10; ERROR  Erreur matching contacts: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such table: contact_imports]&#10; ERROR  Erreur chargement stats V2: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such table: conversation_participants]&#10; ERROR  Erreur chargement familles: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such table: restricted_families]&#10; ERROR  Erreur chargement albums: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: a.userId]&#10; ERROR  Erreur chargement dossiers: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such column: f.userId]&#10; ERROR  Erreur création événement: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : table photo_albums has no column named userId]&#10; ERROR  Erreur création généalogie: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : table genealogy_trees has no column named familyName]&#10; ERROR  Erreur chargement conversations: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such table: conversations]&#10; ERROR  Erreur chargement conversations: [Error: Call to function 'NativeDatabase.prepareAsync' has been rejected.&#10;→ Caused by: Error code : no such table: conversations]&#10;&#10;&#10;et aussi le editprofil dois aussi comporter les information q'on avais omis de l'inscription">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763821811068" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="tu es sur d'avoir mis @&lt;file_name&gt;  a jour ? je vois encore des famille d'origine et email laba.&#10;&#10;aussi on va se connecter a partir du numero">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763819560774" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="tu peut mettre le design des input qui est dans @&lt;file_name&gt; dans @&lt;file_name&gt;&#10;pour l'uniformité">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1763820819770" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
